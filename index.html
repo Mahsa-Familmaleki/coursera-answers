@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Coursera Answers</title>
+    <meta name="description" content="Search and organize answers for your coursework in one place." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Ccircle cx='64' cy='64' r='64' fill='%230066ff'/%3E%3Cpath fill='%23fff' d='M36 40h56v12H36zM36 60h56v12H36zM36 80h36v12H36z'/%3E%3C/svg%3E"/>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="brand" aria-label="Coursera Answers home">
+          <svg class="brand-mark" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="#4f46e5" />
+                <stop offset="100%" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+            <rect width="24" height="24" rx="6" fill="url(#g)" />
+            <path d="M6.5 8.5h11v2h-11zm0 5h11v2h-11zm0 5h7v2h-7z" fill="#fff" />
+          </svg>
+          <span class="brand-name">Coursera Answers</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="main">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1 class="headline">Find answers faster</h1>
+            <p class="subhead">Paste a course link or keywords to search explanations, notes, and solutions curated for learners.</p>
+            <form id="search-form" class="search" aria-labelledby="search-label" novalidate>
+              <label id="search-label" class="sr-only" for="query">Search</label>
+              <div class="input-row">
+                <input id="query" name="query" type="text" inputmode="search" placeholder="e.g. Machine Learning Week 3 gradient descent" autocomplete="off" aria-describedby="search-help" />
+                <button id="search-button" class="btn btn-primary" type="submit">Search</button>
+              </div>
+              <p id="search-help" class="help">Tip: You can paste a course or assignment URL.</p>
+              <p id="form-error" class="form-error" role="alert" aria-live="polite"></p>
+            </form>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="card stat">
+              <div class="stat-num">120k+</div>
+              <div class="stat-label">answers indexed</div>
+            </div>
+            <div class="card stat">
+              <div class="stat-num">2.3s</div>
+              <div class="stat-label">median search time</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2 class="section-title">What you get</h2>
+          <div class="features">
+            <article class="card feature">
+              <div class="feature-icon" aria-hidden="true">🔎</div>
+              <h3 class="feature-title">Precise search</h3>
+              <p class="feature-text">Filter by course, week, question type, and difficulty to pinpoint exactly what you need.</p>
+            </article>
+            <article class="card feature">
+              <div class="feature-icon" aria-hidden="true">🗂️</div>
+              <h3 class="feature-title">Organized notes</h3>
+              <p class="feature-text">Save, tag, and revisit explanations. Your study trail stays tidy and searchable.</p>
+            </article>
+            <article class="card feature">
+              <div class="feature-icon" aria-hidden="true">📤</div>
+              <h3 class="feature-title">Export ready</h3>
+              <p class="feature-text">Export collections to PDF or markdown for offline review or sharing.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="section alt">
+        <div class="container">
+          <h2 class="section-title">How it works</h2>
+          <ol class="steps" role="list">
+            <li class="step">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <h3 class="step-title">Paste a link or topic</h3>
+                <p>Drop in a course URL or type keywords for the concept you are studying.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <h3 class="step-title">Refine and filter</h3>
+                <p>Use filters to narrow by module, week, question style, and difficulty.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <h3 class="step-title">Save what matters</h3>
+                <p>Bookmark helpful explanations into collections that you can export later.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container">
+          <h2 class="section-title">Frequently asked questions</h2>
+          <div class="accordion" data-accordion>
+            <details class="accordion-item" open>
+              <summary>Is this free to use?</summary>
+              <div class="accordion-panel">
+                <p>Yes, the core search is free. Advanced features may require an account.</p>
+              </div>
+            </details>
+            <details class="accordion-item">
+              <summary>Does it support all courses?</summary>
+              <div class="accordion-panel">
+                <p>We prioritize popular courses first, with continuous indexing for new ones.</p>
+              </div>
+            </details>
+            <details class="accordion-item">
+              <summary>Can I contribute answers?</summary>
+              <div class="accordion-panel">
+                <p>Yes. Sign in to submit explanations, improvements, or report issues.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="container cta-inner">
+          <h2 class="cta-title">Ready to study smarter?</h2>
+          <a class="btn btn-primary btn-lg" href="#" id="get-started">Get started</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="copyright">© <span id="year"></span> Coursera Answers</p>
+        <nav class="nav small" aria-label="Footer">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
